@@ -1,0 +1,33 @@
+import Supermarket_Base_Classes as classes
+
+user_cart = []
+
+print("Hello! Welcome to the supermarket!")
+enter_market = input("Would you like to check out our stores? (yes/no) ").strip().lower()
+
+if enter_market == "yes":
+    print("Great! Here is a list of our stores:\n Target \n Wawa \n Five Below")
+    store = input("Which store would you like to visit? ")
+    
+    # !!! Add the list of items in the store. !!!
+    print(f"Here are the items available at {store}: ")
+
+
+
+# print("Thanks for visiting our supermarket")
+
+
+
+
+# Allows customer to purchase an items
+def purchase_item(cart, total_price, item):
+    cart.append(item)
+    total_price += 0
+
+# Allows customer to see the item's price.
+def see_item_price(item):
+    print(item.get_price)
+
+# Allows customer to see the item's price.
+def see_item_price(item):
+    print(item.get_price)
