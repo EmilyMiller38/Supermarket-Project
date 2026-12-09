@@ -8,7 +8,7 @@ in the init method
 To create an item example:
 item = Item("mango", "SN001", 1.2)
 """
-class Item:
+class Item(object):
     # Base class to define the common members in all child classes.
     name = ""
     serial_num = ""
